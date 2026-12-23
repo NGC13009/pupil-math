@@ -4,7 +4,9 @@
 
 在线阅读：[《小学数学（构造主义思想实验版）》 - 在线阅读](https://limitless.net.cn/wp-content/uploads/xiuxian/pupilmath/)
 
-PDF版：[小学数学（构造主义思想实验版）A5版](https://github.com/NGC13009/pupil-math/releases/latest/download/%E5%B0%8F%E5%AD%A6%E6%95%B0%E5%AD%A6%EF%BC%88%E6%9E%84%E9%80%A0%E4%B8%BB%E4%B9%89%E6%80%9D%E6%83%B3%E5%AE%9E%E9%AA%8C%E7%89%88%EF%BC%89A5%E7%89%88.pdf)
+PDF版发布页面：[小学数学（构造主义思想实验版）A5版 - release](https://github.com/NGC13009/pupil-math/releases/tag/261224)
+
+PDF版下载：[小学数学（构造主义思想实验版）A5版](https://github.com/NGC13009/pupil-math/releases/download/261224/pupilmathA5.pdf)
 
 ## 说明
 
